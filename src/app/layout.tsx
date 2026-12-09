@@ -13,9 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Striver Empire Automation — Product Report Assistant",
-  description:
-    "Generate live Striver Empire product catalogs, discount calculations, and matching Excel & PDF reports.",
+  title: "Striver — Download Android App",
+  description: "Download the official Striver Android application (.apk).",
 };
 
 export default function RootLayout({
